@@ -8,7 +8,7 @@ Daniel Becerra | [d.becerrao@uniandes.edu.co](mailto:d.becerrao@uniandes.edu.co)
 Andrés Felipe Vélez Vélez | [af.velezv1@uniandes.edu.co](mailto:af.velezv1@uniandes.edu.co)
 
 # Enlace estrategia de pruebas
-[Estrategia de Pruebas]()
+[Estrategia de Pruebas](https://drive.google.com/file/d/1_mioi7_rjnU9ZNgluyYzUr-AVrj91Faf/view?usp=drive_link)
 
 # Resultados de la estrategia para la semana 1 con énfasis en todo lo realizado
 [Resultados](https://github.com/afvelezUniandes/misw4103-2024-15-final/wiki/Resultados-Semana-1)
