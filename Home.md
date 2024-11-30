@@ -13,5 +13,8 @@ Andrés Felipe Vélez Vélez | [af.velezv1@uniandes.edu.co](mailto:af.velezv1@un
 # Enlace a sistema de registro de incidencias
 [Incidencias](https://github.com/afvelezUniandes/misw4103-2024-15-final/issues)
 
+# Limitaciones, costos adicionales, ventajas y desventajas
+[Consideraciones](https://github.com/afvelezUniandes/misw4103-2024-15-final/wiki/Consideraciones)
+
 # Enlace al video
 [video semana 8]()
