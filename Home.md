@@ -20,4 +20,4 @@ Andrés Felipe Vélez Vélez | [af.velezv1@uniandes.edu.co](mailto:af.velezv1@un
 [Consideraciones](https://github.com/afvelezUniandes/misw4103-2024-15-final/wiki/Consideraciones)
 
 # Enlace al video
-[video semana 8]()
+[video semana 8](https://youtu.be/q8ZVsNoh964)
