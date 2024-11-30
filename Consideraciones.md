@@ -9,8 +9,6 @@
 
 ## Costos Adicionales
 
-### Gastos No Contemplados Inicialmente
-
 - 💰 Posibles costos extra en AWS por uso extendido de recursos
 - 📜 Licencias de herramientas adicionales no incluidas en el presupuesto inicial
 - ⚙️ Tiempo extra necesario para mantenimiento de pruebas
