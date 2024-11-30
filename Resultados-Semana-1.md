@@ -48,6 +48,7 @@
 - Todo el ambiente está listo para comenzar las pruebas E2E
 - Los casos de prueba están documentados y revisados
 - La infraestructura está optimizada para el rendimiento
+- Existe aplicación de pruebas según lo planteado
 
 ---
-**Siguiente Paso**: Iniciar la fase de desarrollo de pruebas E2E y reconocimiento en la Semana 2.
+**Siguiente Paso**: Continuar la fase de desarrollo de pruebas E2E y reconocimiento en la Semana 2.
