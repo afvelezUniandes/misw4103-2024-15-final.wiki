@@ -17,7 +17,6 @@
 
 ## Ventajas
 
-### Aspectos Positivos del Proceso
 - 🎯 Enfoque integral que cubre diferentes tipos de pruebas:
   - Pruebas manuales
   - Pruebas automatizadas
@@ -28,7 +27,6 @@
 
 ## Desventajas
 
-### Puntos a Mejorar
 - ⚠️ Tiempo limitado para pruebas exploratorias manuales
 - 📝 Posible sobrecarga en la semana 8 para documentación y entregables
 - 🔧 Dependencia de herramientas específicas que pueden presentar:
