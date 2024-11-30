@@ -11,7 +11,7 @@ Andrés Felipe Vélez Vélez | [af.velezv1@uniandes.edu.co](mailto:af.velezv1@un
 [Estrategia de Pruebas]()
 
 # Resultados de la estrategia para la semana 1 con énfasis en todo lo realizado
-[Resultado] (https://github.com/afvelezUniandes/misw4103-2024-15-final/wiki/Resultados-Semana-1)
+[Resultado](https://github.com/afvelezUniandes/misw4103-2024-15-final/wiki/Resultados-Semana-1)
 
 # Enlace a sistema de registro de incidencias
 [Incidencias](https://github.com/afvelezUniandes/misw4103-2024-15-final/issues)
