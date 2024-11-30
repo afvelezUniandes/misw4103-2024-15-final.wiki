@@ -29,5 +29,4 @@
 - 📝 Posible sobrecarga en la semana 8 para documentación y entregables
 - 🔧 Dependencia de herramientas específicas que pueden presentar:
   - Problemas de compatibilidad
-  - Curva de aprendizaje
   - Limitaciones técnicas
